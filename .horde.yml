@@ -7,17 +7,16 @@ list: dev
 type: library
 homepage: https://www.horde.org/libraries/Horde_Kolab_Session
 authors:
-  -
-    name: Gunnar Wrobel
+  - name: Gunnar Wrobel
     user: wrobel
     email: p@rdus.de
     active: true
     role: lead
 version:
-  release: 2.0.4
+  release: 2.1.0-alpha
   api: 1.1.0
 state:
-  release: stable
+  release: alpha
   api: stable
 license:
   identifier: LGPL-2.1-only
@@ -36,3 +35,4 @@ dependencies:
   dev:
     composer:
       horde/test: ^3
+vendor: horde
