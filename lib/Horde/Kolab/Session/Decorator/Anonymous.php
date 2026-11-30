@@ -68,7 +68,7 @@ extends Horde_Kolab_Session_Decorator_Base
      *
      * @throws Horde_Kolab_Session_Exception If the connection failed.
      */
-    public function connect($user_id = null, array $credentials = null)
+    public function connect($user_id = null, ?array $credentials = null)
     {
         if ($user_id === null && $credentials === null) {
             $this->_session->connect($this->_anonymous_id, array('password' => $this->_anonymous_pass));

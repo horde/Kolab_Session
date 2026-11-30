@@ -71,7 +71,7 @@ class Horde_Kolab_Session_Base extends Horde_Kolab_Session_Abstract
      *
      * @throws Horde_Kolab_Session_Exception If the connection failed.
      */
-    public function connect($user_id = null, array $credentials = null)
+    public function connect($user_id = null, ?array $credentials = null)
     {
         $this->_data['user']['id'] = $user_id;
         if (isset($credentials['password'])) {

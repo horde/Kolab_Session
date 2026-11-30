@@ -44,7 +44,7 @@ interface Horde_Kolab_Session
      *
      * @throws Horde_Kolab_Session_Exception If the connection failed.
      */
-    public function connect($user_id = null, array $credentials = null);
+    public function connect($user_id = null, ?array $credentials = null);
 
     /**
      * Return the user id used for connecting the session.
